@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "name": "Markandeyulu",
+    "role": "Founder",
+    "bio": "Leads the company’s vision, business strategy, and technology initiatives to deliver innovative web solutions and support company growth.",
+    "photo": "/team-photos/cebc775f-7770-48f4-9f13-66201623a467.webp",
+    "skills": [
+      "Leadership",
+      "Business Strategy",
+      "Project Management",
+      "Web Technologies"
+    ],
+    "linkedin": "https://www.linkedin.com/company/mark-tech-nologies/",
+    "department": "MD",
+    "active": true,
+    "updatedAt": "2026-10-14T20:12:58.513Z"
+  },
+  {
+    "id": 2,
+    "name": "Sandhya Kollipara",
+    "role": "General Manager",
+    "bio": "Oversees daily business operations, coordinates team activities, manages projects, and ensures smooth workflow and client satisfaction.",
+    "photo": "/images/sandya.jpeg",
+    "skills": [
+      "Team Management",
+      "Project Coordination",
+      "Operations Management",
+      "Client Relations"
+    ],
+    "linkedin": "https://www.linkedin.com/in/member2-profile/"
+  },
+  {
+    "id": 3,
+    "name": "Gayathri Chennamsetti",
+    "role": "Full Stack Developer",
+    "bio": "Develops responsive web applications by building user-friendly interfaces and implementing server-side functionality and database integration.",
+    "photo": "/images/gayathri.jpeg",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "Database"
+    ],
+    "linkedin": "https://www.linkedin.com/in/gayathri-chennamsetti11/"
+  },
+  {
+    "id": 4,
+    "name": "Mounika Devi Thirri",
+    "role": "Front End Developer",
+    "bio": "Creates responsive and interactive website interfaces, focusing on layout, visual presentation, accessibility, and user experience.",
+    "photo": "/images/mouni.jpeg",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Responsive Web Design"
+    ],
+    "linkedin": "https://www.linkedin.com/in/mounika-devi-thirri-a3a68231b/"
+  },
+  {
+    "id": 5,
+    "name": "Anusha",
+    "role": "Back End Developer",
+    "bio": "Develops server-side application logic, builds APIs, manages database operations, and supports secure communication between the frontend and backend.",
+    "photo": "/images/anusha.jpeg",
+    "skills": [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Database Management",
+      "Server-Side Programming"
+    ],
+    "linkedin": "https://www.linkedin.com/in/anusha-naga-08b2a6184/?isSelfProfile=false"
+  },
+  {
+    "id": 6,
+    "name": "Pavani",
+    "role": "Full Stack Developer",
+    "bio": "Builds and maintains complete web applications, including frontend interfaces, backend services, API integration, and database connectivity.",
+    "photo": "/images/pavani.jpeg",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "Database"
+    ],
+    "linkedin": "https://www.linkedin.com/in/pavani-guntamukkala-265383420/?isSelfProfile=false"
+  },
+  {
+    "id": 7,
+    "name": "Rajesh",
+    "role": "Full Stack Developer",
+    "bio": "Builds and maintains complete web applications, including frontend interfaces, backend services, API integration, and database connectivity.",
+    "photo": "/images/rajesh.jpg",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express.js",
+      "Database"
+    ],
+    "linkedin": "https://www.linkedin.com/in/rajesh-padala-71860b2bb"
+  },
+  {
+    "id": 8,
+    "name": "Laxmi Sri Durga",
+    "role": "Front End Developer",
+    "bio": "Develops user-friendly and mobile-responsive web pages, implements interactive components, and improves website usability across devices.",
+    "photo": "/images/durga.jpeg",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Responsive Design",
+      "UI Implementation"
+    ],
+    "linkedin": "https://www.linkedin.com/in/lakshmi-sri-durga-sankabathula-413a31383/?isSelfProfile=false"
+  }
+]

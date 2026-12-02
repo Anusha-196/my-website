@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Details | Mark Technologies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .details-wrap {
+      max-width: 1000px;
+      margin: 70px auto;
+      padding: 24px;
+    }
+    .details-hero {
+      padding: 55px 35px;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #075985, #06b6d4);
+      color: white;
+    }
+    .details-hero h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      margin: 15px 0;
+    }
+    .details-content {
+      padding: 30px 0;
+      line-height: 1.8;
+    }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 25px;
+      color: #009fe3;
+      text-decoration: none;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="details-wrap">
+    <a class="back-link" href="/#work">← Back to Our Work</a>
+
+    <section class="details-hero">
+      <span id="category">OUR WORK</span>
+      <h1 id="title">Project Details</h1>
+      <p id="intro"></p>
+    </section>
+
+    <section class="details-content">
+      <h2>About This Service</h2>
+      <p id="description"></p>
+
+      <h2>What We Offer</h2>
+      <ul id="features"></ul>
+
+      <h2>Technologies & Tools</h2>
+      <p id="technologies"></p>
+
+      <a class="back-link" href="/#contact">
+        Discuss Your Project →
+      </a>
+    </section>
+  </main>
+
+  <script>
+    const projects = {
+      web: {
+        category: "WEB DEVELOPMENT",
+        title: "Website & Digital Solutions",
+        intro: "Modern websites built around your business goals.",
+        description:
+          "We create responsive, user-friendly websites for businesses, startups and organizations. Each project is planned around its requirements and target audience.",
+        features: [
+          "Responsive website design",
+          "Business and portfolio websites",
+          "Frontend and backend development",
+          "Website maintenance and improvements"
+        ],
+        technologies: "HTML, CSS, JavaScript, Node.js and Express.js"
+      },
+
+      marketing: {
+        category: "DIGITAL MARKETING",
+        title: "Local Business Visibility",
+        intro: "Helping businesses improve their online presence.",
+        description:
+          "We help businesses present their services online and build a consistent digital presence through suitable marketing strategies.",
+        features: [
+          "Online business presence",
+          "Social media content planning",
+          "Search engine optimization support",
+          "Campaign planning and reporting"
+        ],
+        technologies: "Digital marketing tools, analytics and SEO tools"
+      },
+
+      gis: {
+        category: "GIS / OSM",
+        title: "Mapping Workflows",
+        intro: "Organized mapping and geospatial data workflows.",
+        description:
+          "We support mapping-related projects involving geographic information, map data review and quality checks based on project requirements.",
+        features: [
+          "Map data review",
+          "Geospatial data quality checks",
+          "OpenStreetMap-related workflows",
+          "Mapping data organization"
+        ],
+        technologies: "GIS tools, OpenStreetMap and data quality tools"
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const project = projects[params.get("project")] || projects.web;
+
+    document.title = project.title + " | Mark Technologies";
+    document.getElementById("category").textContent = project.category;
+    document.getElementById("title").textContent = project.title;
+    document.getElementById("intro").textContent = project.intro;
+    document.getElementById("description").textContent = project.description;
+    document.getElementById("technologies").textContent =
+      project.technologies;
+
+    const list = document.getElementById("features");
+    project.features.forEach(feature => {
+      const li = document.createElement("li");
+      li.textContent = feature;
+      list.appendChild(li);
+    });
+  </script>
+
+</body>
+</html>

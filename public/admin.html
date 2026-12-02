@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Manage Mark Technologies job listings.">
+  <title>Website Admin | Mark Technologies</title>
+  <link rel="stylesheet" href="/staff.css">
+</head>
+<body>
+  <header class="staff-header">
+    <a class="brand" href="/" aria-label="Mark Technologies home"><img src="/images/my-logo.png" alt="Mark Technologies"></a>
+    <div><span id="adminIdentity">Website Admin</span><button class="button outline" id="adminLogout" type="button">Sign out</button></div>
+  </header>
+  <main class="dashboard wrap">
+    <div class="eyebrow">PRIVATE AREA</div>
+    <h1>Website <span>admin.</span></h1>
+    <p>Manage published job listings.</p>
+    <section class="panel" aria-labelledby="jobFormTitle">
+      <div class="panel-head"><div><h2 id="jobFormTitle">Publish a job</h2><p>Add a listing to the Careers page.</p></div></div>
+      <form class="job-form" id="jobForm">
+        <label>Job title *<input name="title" maxlength="150" required></label>
+        <label>Department *<input name="department" maxlength="100" required></label>
+        <label>Job type<select name="type"><option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option></select></label>
+        <label>Location<input name="location" maxlength="120" placeholder="Pithapuram / Remote"></label>
+        <label>Work mode<select name="workMode"><option>Office</option><option>Hybrid</option><option>Remote</option></select></label>
+        <label>Openings<input name="openings" maxlength="20"></label>
+        <label>Eligibility<input name="eligibility" maxlength="250"></label>
+        <label>Compensation / stipend<input name="compensation" maxlength="100"></label>
+        <label>Skills<input name="skills" maxlength="500"></label>
+        <label>Last date<input name="deadline" type="date"></label>
+        <label class="wide">Responsibilities<textarea name="responsibilities" maxlength="1500" rows="3"></textarea></label>
+        <label class="wide">Description *<textarea name="description" maxlength="2500" rows="5" required></textarea></label>
+        <button class="button" type="submit">Publish job</button>
+        <div class="message" id="jobFormMessage" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+    <section class="panel" aria-labelledby="jobsHeading">
+      <div class="panel-head"><div><h2 id="jobsHeading">Manage jobs</h2><p>Publish or remove listings shown on the Careers page.</p></div><button class="button outline" type="button" id="refreshJobs">Refresh</button></div>
+      <div class="admin-jobs-list" id="adminJobsList" aria-live="polite">Loading jobs…</div>
+      <div class="message" id="jobsMessage" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="/admin-dashboard.js"></script>
+</body>
+</html>

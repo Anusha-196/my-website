@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Website & Digital Solutions",
+    "category": "Web Development",
+    "description": "Responsive digital experiences designed around business goals.",
+    "services": [
+      "Website design",
+      "Development",
+      "SEO foundations"
+    ],
+    "link": ""
+  },
+  {
+    "name": "Local Business Visibility",
+    "category": "Digital Marketing",
+    "description": "Practical online visibility and campaign support for growing businesses.",
+    "services": [
+      "Social media",
+      "Campaign planning",
+      "Local SEO"
+    ],
+    "link": ""
+  },
+  {
+    "name": "Mapping & Geospatial Workflows",
+    "category": "GIS & Mapping",
+    "description": "Mapping support and geospatial quality workflows, based on confirmed project scope.",
+    "services": [
+      "GIS",
+      "OpenStreetMap support",
+      "Quality checks"
+    ],
+    "link": ""
+  }
+]

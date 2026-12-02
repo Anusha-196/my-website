@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Secure administrator sign in for Mark Technologies.">
+  <title>Admin Login | Mark Technologies</title>
+  <link rel="stylesheet" href="/staff.css">
+</head>
+<body>
+  <main class="login-shell">
+    <a class="brand" href="/" aria-label="Mark Technologies home"><img class="login-logo" src="/images/my-logo.png" alt="Mark Technologies"></a>
+    <section class="login-card">
+      <div class="eyebrow">PRIVATE AREA</div>
+      <h1>Admin <span>login</span></h1>
+      <p>Sign in to view and manage job listings.</p>
+      <form id="adminLoginForm">
+        <label>Admin email<input name="email" type="email" autocomplete="username" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="button" type="submit">Sign in securely</button>
+        <div class="message" id="loginMessage" role="status" aria-live="polite"></div>
+      </form>
+      <a class="back-link" href="/">← Back to website</a>
+    </section>
+  </main>
+  <script src="/admin-login.js"></script>
+</body>
+</html>

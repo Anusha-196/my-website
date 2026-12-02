@@ -1,0 +1,25 @@
+{
+  "name": "mark-technologies-website",
+  "version": "1.0.0",
+  "description": "Responsive full-stack website for Mark Technologies",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/team-api.test.cjs tests/team-ui.test.cjs",
+    "test:regression": "python tests/regression.py"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.0",
+    "sharp": "^0.35.5"
+  }
+}
